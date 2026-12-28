@@ -1,0 +1,62 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>InvoiceDesk | Review</title><style>
+*{box-sizing:border-box}body{background:#f2f5f7;color:#162f43;font:16px/1.5 system-ui;margin:0}
+main{max-width:970px;margin:auto;padding:32px 5%}header,summary,section{display:flex;align-items:center;gap:12px}
+header{justify-content:space-between;color:#14685e}h1{font-size:clamp(26px,4vw,40px);margin:30px 0 0;letter-spacing:-1px}
+p{margin:6px 0 22px;color:#52667b}article,details{border:1px solid #dae3ea;background:white;border-radius:12px}
+article{flex:1;padding:15px}article b{display:block;font-size:30px}article:first-child{background:#14354c;color:white}
+article:nth-child(2){background:#def5ed;color:#07574e}article:last-child{background:#fff0db;color:#843f18}
+details{margin:8px 0}summary{cursor:pointer;padding:14px;flex-wrap:wrap}
+summary:before{content:'+';color:#13675e}details[open] summary:before{content:'−'}
+summary strong{margin-left:auto}small{font-size:13px;color:#516878}
+div{padding:14px;background:#f8fafb;border-radius:0 0 12px 12px}em{font-style:normal;color:#884721}
+input{accent-color:#12675c;margin:28px 6px 18px 0}input:checked~.matched{display:none}
+@media(max-width:580px){article{padding:9px;font-size:13px}summary span{order:5;width:100%}section{gap:5px}}
+</style><main><header><b>InvoiceDesk</b><small>Synthetic data · INR</small></header><h1>Invoice reconciliation</h1><p>Expand a row to compare the order, delivery and bill.</p><section><article>Invoice rows<b>12</b></article><article>Matched<b>4</b></article><article>Review<b>8</b></article></section><input type="checkbox" id="filter" checked><label for="filter">Show only rows needing review</label><details class="matched" >
+        <summary><b>INV01</b><small>Line 2</small><span>Three-way match</span>
+        <strong>₹6,000</strong></summary>
+        <div>P01 · Hardware<br>Ordered 5 · Received 5 · Billed 5
+        <br>Unit price in INR &nbsp; Order 1200 · Bill 1200</div></details><details class="review" open>
+        <summary><b>INV02</b><small>Line 3</small><span>Receipt quantity mismatch</span>
+        <strong>₹8,000</strong></summary>
+        <div>P02 · Software<br>Ordered 10 · Received 7 · Billed 10
+        <br>Unit price in INR &nbsp; Order 800 · Bill 800<br><em>Check 3 extra billed units × ₹800 = ₹2,400 with receiving.</em></div></details><details class="review" >
+        <summary><b>INV03</b><small>Line 4</small><span>Price mismatch</span>
+        <strong>₹2,200</strong></summary>
+        <div>P03 · Supplies<br>Ordered 4 · Received 4 · Billed 4
+        <br>Unit price in INR &nbsp; Order 500 · Bill 550</div></details><details class="review" >
+        <summary><b>INV04</b><small>Line 5</small><span>Duplicate invoice</span>
+        <strong>₹6,000</strong></summary>
+        <div>P04 · Hardware<br>Ordered 2 · Received 2 · Billed 2
+        <br>Unit price in INR &nbsp; Order 3000 · Bill 3000</div></details><details class="review" >
+        <summary><b>INV04</b><small>Line 6</small><span>Duplicate invoice</span>
+        <strong>₹6,000</strong></summary>
+        <div>P04 · Hardware<br>Ordered 2 · Received 2 · Billed 2
+        <br>Unit price in INR &nbsp; Order 3000 · Bill 3000</div></details><details class="matched" >
+        <summary><b>INV05</b><small>Line 7</small><span>Three-way match</span>
+        <strong>₹1,600</strong></summary>
+        <div>P05 · Supplies<br>Ordered 8 · Received 8 · Billed 8
+        <br>Unit price in INR &nbsp; Order 200 · Bill 200</div></details><details class="matched" >
+        <summary><b>INV06</b><small>Line 8</small><span>Three-way match</span>
+        <strong>₹4,200</strong></summary>
+        <div>P06 · Software<br>Ordered 3 · Received 3 · Billed 3
+        <br>Unit price in INR &nbsp; Order 1400 · Bill 1400</div></details><details class="review" >
+        <summary><b>INV07</b><small>Line 9</small><span>Check category</span>
+        <strong>₹5,000</strong></summary>
+        <div>P07 · Unclassified<br>Ordered 1 · Received 1 · Billed 1
+        <br>Unit price in INR &nbsp; Order 5000 · Bill 5000</div></details><details class="review" >
+        <summary><b>INV08</b><small>Line 10</small><span>Vendor mismatch</span>
+        <strong>₹5,400</strong></summary>
+        <div>P08 · Hardware<br>Ordered 6 · Received 6 · Billed 6
+        <br>Unit price in INR &nbsp; Order 900 · Bill 900</div></details><details class="review" >
+        <summary><b>INV09</b><small>Line 11</small><span>Missing receipt</span>
+        <strong>₹3,600</strong></summary>
+        <div>P09 · Software<br>Ordered 2 · Received Missing · Billed 2
+        <br>Unit price in INR &nbsp; Order 1800 · Bill 1800</div></details><details class="matched" >
+        <summary><b>INV10</b><small>Line 12</small><span>Three-way match</span>
+        <strong>₹2,400</strong></summary>
+        <div>P10 · Supplies<br>Ordered 4 · Received 4 · Billed 4
+        <br>Unit price in INR &nbsp; Order 600 · Bill 600</div></details><details class="review" >
+        <summary><b>INV11</b><small>Line 13</small><span>Missing order</span>
+        <strong>₹700</strong></summary>
+        <div>P11 · Hardware<br>Ordered Missing · Received Missing · Billed 1
+        <br>Unit price in INR &nbsp; Order Missing · Bill 700</div></details><p>Read-only demo. A match does not authorize payment.</p></main></html>
