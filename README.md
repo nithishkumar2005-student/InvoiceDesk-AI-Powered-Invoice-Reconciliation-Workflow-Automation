@@ -24,7 +24,9 @@ Clear the review filter to see all **12 synthetic rows**. Four matched and eight
 
 ## Architecture
 
-![InvoiceDesk data flow from purchase orders, receipts and invoices through Python to Excel, the browser and MCP clients](docs/InvoiceDesk-Architecture.png)
+<img width="1656" height="1428" alt="InvoiceDesk-Architecture" src="https://github.com/user-attachments/assets/f920e22d-d056-4a9d-ab3d-875bbc53d90c" />
+
+
 
 | Layer | Implementation |
 | --- | --- |
